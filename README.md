@@ -1,8 +1,49 @@
-# React + Vite
+# ⚛️ React Tabs & Undo Demo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React application that demonstrates:
 
-Currently, two official plugins are available:
+- Tab navigation
+- State management
+- Like (❤️) counter
+- Undo functionality (instant & delayed)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project is built for learning how React state, props, and components work together.
+
+---
+
+## 🚀 Features
+
+- 🔹 Multiple Tabs (Tab 1 – Tab 4)
+- ❤️ Like counter with increment button
+- ↩️ Undo button
+- ⏱️ Undo with delay (Undo in 2 seconds)
+- 📦 Clean component-based structure
+- ⚛️ Built using modern React (Hooks)
+
+---
+
+## 🖥️ Preview
+
+Run locally at:
+
+# ⚛️ React Tabs & Undo Demo App
+
+A simple React application that demonstrates:
+
+- Tab navigation
+- State management
+- Like (❤️) counter
+- Undo functionality (instant & delayed)
+
+This project is built for learning how React state, props, and components work together.
+
+---
+
+## 🚀 Features
+
+- 🔹 Multiple Tabs (Tab 1 – Tab 4)
+- ❤️ Like counter with increment button
+- ↩️ Undo button
+- ⏱️ Undo with delay (Undo in 2 seconds)
+- 📦 Clean component-based structure
+- ⚛️ Built using modern React (Hooks)
